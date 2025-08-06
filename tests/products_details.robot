@@ -1,7 +1,4 @@
 ***Settings***
-
-Documentation    This is a test suite for products details page
-
 Resource          ../resources/ContactUsPage.resource
 Resource          ../resources/RegisterUserPage.resource
 Resource          ../resources/ProductsDetailsPage.resource
@@ -9,7 +6,7 @@ Resource          ../resources/ProductsDetailsPage.resource
 Suite Setup    Open the browser
 Suite Teardown    Close Browser
 
-Library    SeleniumLibrary
+Documentation    This is a test suite for products details page
 
 ***Test Cases***
 Products details page

@@ -1,7 +1,4 @@
 ***Settings***
-
-Documentation    This is a test suite for search product page
-
 Resource          ../resources/ProductsDetailsPage.resource
 Resource          ../resources/RegisterUserPage.resource
 Resource          ../resources/SearchProduct.resource
@@ -9,7 +6,7 @@ Resource          ../resources/SearchProduct.resource
 Suite Setup   Open the browser
 Suite Teardown    Close Browser
 
-Library    SeleniumLibrary
+Documentation    This is a test suite for search product page
 
 ***Test Cases***
 Search product
