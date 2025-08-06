@@ -2,15 +2,19 @@
 
 Library    SeleniumLibrary
 
+Resource    ../pages/home_page.resource
+Resource    ../pages/test_case_page.resource
+
 Documentation    Test case page
 
 
 ***Keywords***
-That home page is visible
-    Element Should Be Visible       xpath=//*[@id="header"]/div/div/div/div[2]/div/ul/li[1]/a
-
+Access test case page
+    Menu home is visible
+    Click on test case
+    
 Click on test case page
-    Click Element       xpath=//*[@id="header"]/div/div/div/div[2]/div/ul/li[5]/a
+    Go to test cases page
 
 Valid navigated to test cases page successfully
-    Element Should Be Visible       xpath=//*[@id="form"]/div/div[1]/div/h2/b
+   Should be on test cases page

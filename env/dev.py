@@ -1,2 +1,2 @@
-URL = "https://google.com.br"
+URL = "https://automationexercise.com/"
 HEADLESS = False

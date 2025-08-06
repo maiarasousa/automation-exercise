@@ -1,7 +1,4 @@
 ***Settings***
-
-Documentation    This is a test suite for subscription home page
-
 Resource          ../resources/ProductsDetailsPage.resource
 Resource          ../resources/RegisterUserPage.resource
 Resource          ../resources/SubscriptionHomePage.resource
@@ -9,7 +6,7 @@ Resource          ../resources/SubscriptionHomePage.resource
 Suite Setup    Open the browser
 Suite Teardown    Close Browser
 
-Library    SeleniumLibrary
+Documentation    This is a test suite for subscription home page
 
 ***Test Cases***
 Subscription home page

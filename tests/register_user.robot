@@ -1,16 +1,12 @@
 *** Settings ***
-
-Documentation     This is a test suite for registering a user
-
 Resource          ../resources/RegisterUserPage.resource
 
 Suite Setup    Open the browser
 Suite Teardown    Close Browser
 
-Library    SeleniumLibrary
+Documentation     This is a test suite for registering a user
 
 *** Test Cases ***
-
 Register a new user
     [Tags]    register
     Given on the registration page
